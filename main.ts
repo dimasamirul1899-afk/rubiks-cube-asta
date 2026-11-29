@@ -546,8 +546,8 @@ const ROT_MAPS = ROTATIONS.map(rotationMoveMap);
 // Solve one cube: try each orientation with its node budget, keep the
 // shortest solution. The identity orientation gets the largest budget so a
 // solution is all but certain even when the others find nothing.
-const NODES_MAIN = 8000000;
-const NODES_ALT = 4000000;
+const NODES_MAIN = 16000000;
+const NODES_ALT = 8000000;
 
 function solveCube(cube) {
   let best = null;
